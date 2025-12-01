@@ -1,0 +1,42 @@
+{
+	"gdoc": [
+		"What's up man. I'm Ghassan",
+		"Since your new here, I will explain
+		what you are doing.",
+		"You are going to be reviewing code snippets",
+		"And making sure they match with who wrote
+		 them and what people say they do.",
+		"Here, I wrote this java print statement 
+		for you to practice."
+	],
+	"mcdowell": [
+		"Hey man, I'm Patrick.",
+        "This is my C++ code that creates a
+		simple linked list."
+	],
+	"pao": [
+		"Hello, call me Pao.",
+		"I wrote a pointer example", 
+		"using my favorite programming language, C."
+	],
+	"kouts": [
+		"My name is Cris Koutsougeras",
+        "I wrote a python code for implementing
+		the Singleton Pattern."
+	],
+	"mcnulty": [
+		"Hello, my name is Matthew McNulty.",
+        "I was practicing MIPS and wrote this loop."
+	],
+	"zach": [
+		"Hey, I'm Zach Whiddon.",
+		"I brought you a web page made in REACT.",
+		"It's mostly TypeScript stuff to get the 
+		page running. "
+	],
+	"russell": [
+		"Hi! I'm Steele Russell",
+		"This is a java recursive factorial method.",
+        "I was going to show this to my class later."
+	]
+}

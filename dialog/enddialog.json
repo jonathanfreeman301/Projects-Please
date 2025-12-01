@@ -1,0 +1,37 @@
+{
+	"perfect": [
+		"Hello there, I am Dr. Achee.",
+		"I am here to judge your work today.",
+		"It looks like you did amazing and helped
+		everyone out today.",
+		"Looks like you might be owed a promotion soon.",
+		"I look forward to seeing you again tomorrow."
+	],
+	"good": [
+		"Hello there, I am Dr. Achee.",
+		"I am here to judge your work today.",
+		"It looks like you did pretty well and
+		helped most people out.",
+		"There were a few incorrect responses, but
+		that is fine.",
+		"I hope to see you again tomorrow."
+	],
+	"bad": [
+		"Hello there, I am Dr. Achee.",
+		"I am here to judge your work today.",
+		"It looks like your first day could have
+		gone better.",
+		"You still have time to improve though.",
+		"Let's work on doing a little better as
+		time goes on."
+	],
+	"horrible": [
+		"Hello there, I am Dr. Achee.",
+		"I am here to judge your work today.",
+		"It looks like you weren't able to help
+		anyone out today.",
+		"I will be nice since it was your first day.",
+		"Let's just try not to make this a habit, okay?",
+		"See you again tomorrow."
+	]
+}

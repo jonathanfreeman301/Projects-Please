@@ -1,0 +1,30 @@
+{
+	"gdoc": [
+		"Come on, man. I'm trying to help you out.",
+		"Take this seriously, okay?",
+		"The big boss is coming in today",
+		"So try your best to get them all correct.",
+	],
+	"mcdowell": [
+		"I'm pretty sure this is right.",
+        "But I will take another look."
+	],
+	"pao": [
+		"Oh no!",
+        "What could I have done wrong?"
+	],
+	"kouts": [
+		"Ah you're right.",
+		"I messed up my singleton."
+	],
+	"mcnulty": [
+		"This all seemed right to me..",
+	],
+	"zach": [
+		"Crap, I forgot to push my changes.",
+	],
+	"russell": [
+		"I always forget about that stupid 
+		base case",
+	]
+}

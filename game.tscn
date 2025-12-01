@@ -1,0 +1,65 @@
+[gd_scene load_steps=7 format=3 uid="uid://hgqrqy1klmj2"]
+
+[ext_resource type="Texture2D" uid="uid://doxkrh4cjo872" path="res://sprites/projects, please desk.png" id="1_80nbo"]
+[ext_resource type="Script" uid="uid://dbbavsqyertgq" path="res://game.gd" id="1_feb5d"]
+[ext_resource type="Texture2D" uid="uid://dfcn0druxvmcp" path="res://sprites/acceptbutton.png" id="3_fc0e3"]
+[ext_resource type="Texture2D" uid="uid://qyhxr58ihd6e" path="res://sprites/denytbutton.png" id="4_7jktm"]
+[ext_resource type="AudioStream" uid="uid://cdpqpk7okqdeo" path="res://sfx/speech-entrant.wav" id="5_7jktm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_feb5d"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_feb5d")
+
+[node name="DeskSprite" type="Sprite2D" parent="."]
+position = Vector2(576, 324)
+scale = Vector2(0.59999996, 0.6)
+texture = ExtResource("1_80nbo")
+
+[node name="NPCEndPoint" type="Marker2D" parent="."]
+position = Vector2(405, 0)
+
+[node name="NPCSpawnPoint" type="Marker2D" parent="."]
+
+[node name="NPC" type="CharacterBody2D" parent="."]
+
+[node name="NPCSprite" type="Sprite2D" parent="NPC"]
+visibility_layer = 512
+position = Vector2(-221, 222)
+scale = Vector2(0.3, 0.3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NPC"]
+shape = SubResource("RectangleShape2D_feb5d")
+
+[node name="AcceptButton" type="TextureButton" parent="."]
+light_mask = 2
+visibility_layer = 2
+offset_left = 576.0
+offset_top = 498.00003
+offset_right = 776.0
+offset_bottom = 598.0
+scale = Vector2(0.75, 0.75)
+texture_normal = ExtResource("3_fc0e3")
+
+[node name="CodeSprite" type="Sprite2D" parent="."]
+position = Vector2(750, 300)
+
+[node name="DenyButton" type="TextureButton" parent="."]
+light_mask = 2
+visibility_layer = 2
+offset_left = 771.0
+offset_top = 499.00003
+offset_right = 971.0
+offset_bottom = 599.0
+scale = Vector2(0.75, 0.75)
+texture_normal = ExtResource("4_7jktm")
+
+[node name="NPCDialogBox" type="VBoxContainer" parent="."]
+offset_right = 156.0
+offset_bottom = 207.0
+
+[node name="NPCSpeech" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("5_7jktm")
+
+[connection signal="pressed" from="AcceptButton" to="." method="_on_accept_button_pressed"]
+[connection signal="pressed" from="DenyButton" to="." method="_on_deny_button_pressed"]
